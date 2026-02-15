@@ -1,0 +1,6 @@
+python-dotenv
+pymongo
+pandas
+numpy
+setuptools
+certifi
